@@ -1,6 +1,13 @@
 \name{NEWS}
 \title{News for Package 'tm'}
 \encoding{UTF-8}
+\section{Changes in tm version 0.7-21}{
+  \subsection{BUG FIXES}{
+    \itemize{
+      \item Improve native routine registration.
+    }
+  }
+}
 \section{Changes in tm version 0.7-20}{
   \subsection{SIGNIFICANT USER-VISIBLE CHANGES}{
     \itemize{
